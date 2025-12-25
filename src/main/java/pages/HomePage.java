@@ -12,7 +12,6 @@ public class HomePage {
     private WebDriver driver;
     private static final Logger logger = LoggerFactory.getLogger(HomePage.class);
 
-    // Locators
     private By userDetails = By.cssSelector(".user-details");
     private By acceptCookiesButton = By.id("wt-cli-accept-all-btn");
 
